@@ -1,5 +1,5 @@
 const config = {
-  url: 'https://portal.mt.gov.br',
+  url: 'https://google.com.br',
   vus: 10,
   duration: '30s',
 };
