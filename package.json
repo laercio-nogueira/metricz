@@ -1,0 +1,23 @@
+{
+  "name": "k6-metrics",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:full": "npm run k6 && npm run lighthouse && npm run check",
+    "k6": "k6 run project/k6/index.js --summary-export=project/k6/summary.json",
+    "check": "node project/index.js",
+    "lighthouse": "node project/lighthouse/runLighthouse.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chrome-launcher": "^1.2.1",
+    "k6": "^0.0.0",
+    "lighthouse": "^12.8.2",
+    "nodemon": "^3.1.14",
+    "pdfkit": "^0.18.0",
+    "puppeteer": "^24.40.0"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules
+.env
+project/k6/summary.json
+project/lighthouse/report.report.html
+project/lighthouse/report.report.json
+project/lighthouse/report.report.pdf
+project/lighthouse/report.report.txt
+*.pdf
